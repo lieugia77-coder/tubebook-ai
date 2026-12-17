@@ -1,0 +1,14 @@
+# Release signing keystores (NEVER commit private keys to GitHub!)
+*.jks
+*.keystore
+
+# Build artifacts & compiled APKs
+build/
+*.apk
+*.dex
+*.class
+
+# Local OS/editor clutter
+.DS_Store
+*.swp
+*.tmp

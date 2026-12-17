@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background rounded dark gradient-feel plate -->
+    <path
+        android:fillColor="#111827"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Accent red YouTube play semicircle left -->
+    <path
+        android:fillColor="#FF3B5C"
+        android:pathData="M24,34 C24,28.5 28.5,24 34,24 L54,24 L54,84 L34,84 C28.5,84 24,79.5 24,74 Z" />
+    <!-- Accent blue Facebook/AI semicircle right -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M54,24 L74,24 C79.5,24 84,28.5 84,34 L84,74 C84,79.5 79.5,84 74,84 L54,84 Z" />
+    <!-- Play triangle + AI spark center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,39 L71,54 L43,69 Z" />
+    <!-- AI sparkle top-right -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M78,26 L80.5,31.5 L86,34 L80.5,36.5 L78,42 L75.5,36.5 L70,34 L75.5,31.5 Z" />
+</vector>
